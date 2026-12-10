@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Замена масла в Алексине — быстро и качественно</title>
+    <meta name="description" content="Быстрая замена моторного масла и фильтров в Алексине. Работаем аккуратно, подбираем масло под ваш автомобиль.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1a56db;
+            --primary-dark: #1e3a8a;
+            --accent: #f97316;
+            --dark: #0f172a;
+            --gray: #64748b;
+            --light: #f8fafc;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background: var(--light);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: var(--dark);
+            color: white;
+            padding: 16px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.35rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 24px;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            color: white;
+            padding: 80px 0 90px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 32px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .btn:hover {
+            background: #ea580c;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid white;
+            margin-left: 12px;
+        }
+
+        .btn-outline:hover {
+            background: white;
+            color: var(--dark);
+        }
+
+        /* Sections */
+        section {
+            padding: 70px 0;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 12px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--gray);
+            margin-bottom: 48px;
+            font-size: 1.1rem;
+        }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 12px;
+            padding: 32px 24px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            transition: transform 0.2s, box-shadow 0.2s;
+            text-align: center;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+        }
+
+        .service-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            color: var(--gray);
+            font-size: 0.95rem;
+        }
+
+        /* Prices */
+        .prices {
+            background: white;
+        }
+
+        .price-table {
+            max-width: 700px;
+            margin: 0 auto;
+            background: var(--light);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+        }
+
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 18px 28px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .price-row:last-child {
+            border-bottom: none;
+        }
+
+        .price-row:nth-child(even) {
+            background: #f1f5f9;
+        }
+
+        .price-name {
+            font-weight: 500;
+        }
+
+        .price-value {
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .price-note {
+            text-align: center;
+            margin-top: 24px;
+            color: var(--gray);
+            font-size: 0.95rem;
+        }
+
+        /* Advantages */
+        .advantages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 24px;
+            margin-top: 20px;
+        }
+
+        .adv-item {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .adv-item .num {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--accent);
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        /* Contacts */
+        .contacts {
+            background: var(--dark);
+            color: white;
+        }
+
+        .contacts h2 {
+            color: white;
+        }
+
+        .contact-box {
+            max-width: 500px;
+            margin: 0 auto;
+            text-align: center;
+            background: rgba(255,255,255,0.05);
+            padding: 40px;
+            border-radius: 16px;
+        }
+
+        .phone {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--accent);
+            display: block;
+            margin: 20px 0;
+            text-decoration: none;
+        }
+
+        .phone:hover {
+            text-decoration: underline;
+        }
+
+        .contact-info {
+            margin-top: 20px;
+            opacity: 0.85;
+            line-height: 1.8;
+        }
+
+        /* Footer */
+        footer {
+            background: #020617;
+            color: #94a3b8;
+            text-align: center;
+            padding: 24px 0;
+            font-size: 0.9rem;
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 1.9rem;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .btn-outline {
+                display: none;
+            }
+
+            .phone {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                🛢 Замена масла <span>Алексин</span>
+            </div>
+            <nav>
+                <a href="#services">Услуги</a>
+                <a href="#prices">Цены</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Быстрая замена масла<br>в <span>Алексине</span></h1>
+            <p>Меняем моторное масло и фильтры аккуратно и без очередей. Подберём подходящее масло под ваш автомобиль.</p>
+            <a href="#contacts" class="btn">Записаться</a>
+            <a href="tel:+79028436514" class="btn btn-outline">Позвонить</a>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2>Наши услуги</h2>
+            <p class="section-subtitle">Делаем только то, что нужно — быстро и качественно</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🛢️</div>
+                    <h3>Замена моторного масла</h3>
+                    <p>Слив старого масла, заливка нового. Работаем с любыми марками легковых автомобилей.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>Замена масляного фильтра</h3>
+                    <p>Меняем фильтр вместе с маслом. Используем качественные фильтры под ваш автомобиль.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💧</div>
+                    <h3>Другие технические жидкости</h3>
+                    <p>Антифриз, тормозная жидкость, жидкость ГУР — по необходимости.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="prices" class="prices">
+        <div class="container">
+            <h2>Цены</h2>
+            <p class="section-subtitle">Честные и понятные цены без скрытых доплат</p>
+            
+            <div class="price-table">
+                <div class="price-row">
+                    <span class="price-name">Замена масла (работа)</span>
+                    <span class="price-value">от 1 200 ₽</span>
+                </div>
+                <div class="price-row">
+                    <span class="price-name">Замена масла + фильтр (работа)</span>
+                    <span class="price-value">от 1 400 ₽</span>
+                </div>
+                <div class="price-row">
+                    <span class="price-name">Масло (за литр)</span>
+                    <span class="price-value">от 700 ₽</span>
+                </div>
+                <div class="price-row">
+                    <span class="price-name">Масляный фильтр</span>
+                    <span class="price-value">от 350 ₽</span>
+                </div>
+            </div>
+            <p class="price-note">
+                Итоговая стоимость зависит от объёма масла и марки автомобиля.<br>
+                Точную цену скажем после того, как узнаем модель вашей машины.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Почему выбирают нас</h2>
+            <div class="advantages-grid">
+                <div class="adv-item">
+                    <span class="num">01</span>
+                    <strong>Быстро</strong>
+                    <p>Обычно 20–40 минут</p>
+                </div>
+                <div class="adv-item">
+                    <span class="num">02</span>
+                    <strong>Аккуратно</strong>
+                    <p>Без грязи и разводов</p>
+                </div>
+                <div class="adv-item">
+                    <span class="num">03</span>
+                    <strong>Честно</strong>
+                    <p>Говорим реальную цену сразу</p>
+                </div>
+                <div class="adv-item">
+                    <span class="num">04</span>
+                    <strong>Местные</strong>
+                    <p>Работаем в Алексине</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" class="contacts">
+        <div class="container">
+            <h2>Контакты</h2>
+            <p class="section-subtitle" style="color: #94a3b8;">Запишитесь или просто позвоните</p>
+            
+            <div class="contact-box">
+                <p>Телефон для записи:</p>
+                <a href="tel:+79028436514" class="phone">+7 (902) 843-65-14</a>
+                <p>Напишите или позвоните — подскажем какое масло нужно и сколько это будет стоить</p>
+                
+                <div class="contact-info">
+                    <p>📍 г. Алексин, ул. Матросова, 16</p>
+                    <p>🕒 Ежедневно с 9:00 до 19:00</p>
+                    <p>💬 Также можно написать в сообщения ВКонтакте</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            © 2026 Замена масла Алексин. Все права защищены.
+        </div>
+    </footer>
+</body>
+</html>
